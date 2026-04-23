@@ -14,8 +14,16 @@
     width: 100%;
     height: 100vh;
     object-fit: cover;
+    animation: anim 15s linear infinite;
 }
-
+@keyframes anim {
+    from{
+        transform: scale(1) rotate(0deg);
+    }
+    to{
+         transform: scale(2) rotate(10deg);
+    }
+}
 /* Envelope Container */
 .envelope {
     position: absolute;
@@ -82,7 +90,7 @@
 /* Image */
 .byegirl {
     width: 80px;
-    transform: translateY(-50px);
+    transform: translateY(-55px);
     float: right;
 }
 
